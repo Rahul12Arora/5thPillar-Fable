@@ -1,0 +1,8 @@
+packages:
+  - apps/*
+  - packages/*
+allowBuilds:
+  esbuild: true
+  mongodb-memory-server: true
+  msgpackr-extract: true
+  sharp: true

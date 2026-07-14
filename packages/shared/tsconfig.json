@@ -1,0 +1,4 @@
+{
+  "extends": "@fifth-pillar/config/tsconfig.base.json",
+  "include": ["src"]
+}
